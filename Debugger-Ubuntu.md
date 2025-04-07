@@ -22,4 +22,4 @@
             "miDebuggerPath": "/usr/bin/gdb"
         }
     ]
-}```
+}
