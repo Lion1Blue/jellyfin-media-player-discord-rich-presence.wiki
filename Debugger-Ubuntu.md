@@ -1,4 +1,4 @@
-``{
+```{
     "version": "0.2.0",
     "configurations": [
         {
@@ -22,4 +22,4 @@
             "miDebuggerPath": "/usr/bin/gdb"
         }
     ]
-}``
+}```
