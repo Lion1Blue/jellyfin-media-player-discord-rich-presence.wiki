@@ -1,0 +1,1 @@
+export LD_LIBRARY_PATH=/home/mellbero/jellyfin/jellyfin-media-player-discord-rich-presence/external/discord/lib:$LD_LIBRARY_PATH
